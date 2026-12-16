@@ -12,6 +12,14 @@ Does it matter how a sales manager divides clients among reps? This demo splits
 The team and the clients stay the same in every method. Only the split changes.
 This tool compares three ways of dividing the accounts.
 
+## The data
+The 80 accounts are invented. Each one has a yearly value, a monthly workload
+(visits or calls), and a location placed around Kuwait's governorates: Capital,
+Hawalli, Farwaniya, Ahmadi, Jahra, and Mubarak Al-Kabeer. Coordinates are
+approximate. The 5 reps have the same capacity, and each is based in a different
+governorate. `generate_data.py` creates everything, and it uses a fixed seed, so
+the numbers are the same every time you run it.
+
 ## The three methods
 - **Naive:** accounts are handed out in list order.
 - **Geography:** each account goes to the rep with the nearest home area.
