@@ -1,20 +1,22 @@
 # Territory Allocation Demo
 
-**Same team, same 80 accounts: the value gap between the richest and poorest rep
-falls from 61% to 18.5%, and driving drops 73%, from allocation alone.**
+Does it matter how a sales manager divides clients among reps? This demo splits
+80 made-up accounts among 5 reps in three ways and compares the results.
 
 > All data is synthetic and the numbers are illustrative.
 
+![Comparison of the three methods](images/overview.png)
+
 ## The idea
-How a sales manager splits clients among reps changes fairness, workload, and
-travel, even though the team and the clients are the same. This tool compares
-three ways of splitting them.
+The team and the clients stay the same in every method. Only the split changes.
+This tool compares three ways of dividing the accounts.
 
 ## The three methods
-- **Naive:** accounts handed out in list order.
+- **Naive:** accounts are handed out in list order.
 - **Geography:** each account goes to the rep with the nearest home area.
-- **Balanced:** biggest accounts first, each to the rep for whom taking it keeps
-  value, workload, and travel most even. Sliders set how much each matters.
+- **Balanced:** biggest accounts first, each to the rep who can take it with the
+  least imbalance in value, workload, and travel. Sliders set how much each of
+  the three matters.
 
 ## Results (default weights)
 | | Naive | Geography | Balanced |
@@ -23,8 +25,34 @@ three ways of splitting them.
 | Workload gap | 18.2% | 39.1% | 9.1% |
 | Travel (km/month) | 15,496 | 2,448 | 4,136 |
 
+Gap = richest rep minus poorest rep, as a percentage of the average. Lower is
+better in every row.
+
+Geography drives the least but leaves one rep with far richer clients than the
+others. Balanced drives a bit more and gives a much fairer split.
+
+
+## Who covers which accounts
+Each dot is a client, the color is the rep, and the size is the account value.
+
+**Naive:** clients are scattered, so reps drive across the whole country.
+
+![Naive allocation map](images/map-naive.png)
+
+**Geography:** each rep has a compact area, so driving is lowest. But the
+busiest areas hold the biggest clients, so one rep ends up with far more value
+than the others.
+
+![Geography allocation map](images/map-geography.png)
+
+**Balanced:** areas stay fairly compact, and the portfolios are even.
+
+![Balanced allocation map](images/map-balanced.png)
+
+
 ## Run it
 - pip install -r requirements.txt
 - python generate_data.py
 - streamlit run app.py
-- sweep.py tests different slider weights to find the default settings (3 / 1 / 1)
+- sweep.py : tests different slider weights to find the default settings (3 / 1 / 1).
+
