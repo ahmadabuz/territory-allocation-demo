@@ -8,6 +8,8 @@ Does it matter how a sales manager divides clients among reps? This demo splits
 ![Comparison of the three methods](images/overview1.png)
 ![Comparison of the three methods](images/overview2.png)
 
+**Live demo:** [https://your-app-name.streamlit.app](https://territory-allocation-demo-4eerrxmjnnmvviqqulnwjl.streamlit.app/)
+
 ## The idea
 The team and the clients stay the same in every method. Only the split changes.
 This tool compares three ways of dividing the accounts.
