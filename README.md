@@ -63,5 +63,5 @@ than the others.
 - pip install -r requirements.txt
 - python generate_data.py
 - streamlit run app.py
-- sweep.py : tests different slider weights to find the default settings (3 / 1 / 1).
+- sweep.py : tests different slider weights to find the default settings (3 / 1 / 1)
 
