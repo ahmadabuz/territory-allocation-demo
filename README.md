@@ -5,7 +5,8 @@ Does it matter how a sales manager divides clients among reps? This demo splits
 
 > All data is synthetic and the numbers are illustrative.
 
-![Comparison of the three methods](images/overview.png)
+![Comparison of the three methods](images/overview1.png)
+![Comparison of the three methods](images/overview2.png)
 
 ## The idea
 The team and the clients stay the same in every method. Only the split changes.
