@@ -38,17 +38,17 @@ Each dot is a client, the color is the rep, and the size is the account value.
 
 **Naive:** clients are scattered, so reps drive across the whole country.
 
-![Naive allocation map](images/map-naive.png)
+![Naive allocation map](images/Naive.png)
 
 **Geography:** each rep has a compact area, so driving is lowest. But the
 busiest areas hold the biggest clients, so one rep ends up with far more value
 than the others.
 
-![Geography allocation map](images/map-geography.png)
+![Geography allocation map](images/Geography.png)
 
 **Balanced:** areas stay fairly compact, and the portfolios are even.
 
-![Balanced allocation map](images/map-balanced.png)
+![Balanced allocation map](images/Balanced.png)
 
 
 ## Run it
